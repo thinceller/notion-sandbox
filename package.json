@@ -10,7 +10,7 @@
     "start": "tsx src/index.ts"
   },
   "dependencies": {
-    "@notionhq/client": "2.3.0",
+    "@notionhq/client": "5.35.2",
     "dayjs": "1.11.23"
   },
   "devDependencies": {
